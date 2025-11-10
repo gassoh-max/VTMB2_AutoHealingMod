@@ -443,7 +443,6 @@ namespace AutoRestoreMod
                                     return;
 								}
                                 SetPlayerHealth(Player, newHealth);
-                                //healPrevHealth = GetPlayerHealth(Player);
 								healPrevHealth = newHealth;
                                 
 

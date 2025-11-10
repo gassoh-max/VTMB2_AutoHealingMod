@@ -38,13 +38,13 @@ namespace AutoRestoreMod
         UFunction* cachedGetHealthFunc = nullptr;
         UFunction* cachedSetHealthFunc = nullptr;
 
-        // Avvio controllato dopo che il player è in game world
+		// Start game world detection
         bool playerInGameWorld = false;
         int playerReadyCounter = 0;
         static constexpr int PLAYER_READY_DELAY_FRAMES = 20;
         bool currentlyInWorld = false;
 
-        // Logica guarigione graduale + rilevamento combattimento
+		// Health stability detection and healing control
         float healPrevHealth = -1.0f;
         static constexpr int HEAL_STABLE_REQUIRED_FRAMES = 20;
         static constexpr float HEAL_STABLE_EPSILON = 0.01f;
